@@ -8,8 +8,6 @@ You should be able to make changes to the scripts and use _/fwd reload_ to load 
 
 ## Syntax and semantics
 
-### Entry points
-
 All code is written in blocks of some kind. Blocks are delimited by { curly braces }.
 
 The outermost blocks you can use are called _entry points_. Right now, a single kind of entry point is supported:
