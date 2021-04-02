@@ -12,4 +12,4 @@ A trigger can be configured to activate when either a single player or all playe
 
 ## Effect of the trigger
 
-The effect of triggers is defined through a simple [DSL|Scripting DSL].
+The effect of triggers is defined through a simple [[DSL|Scripting DSL]].
